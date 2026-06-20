@@ -1,0 +1,6 @@
+===== FUEL EFFICIENCY REPORT =====
+
+Total Distance: 1600 km
+Total Fuel Used: 24 L
+Average Fuel Economy: 66.6667 km/L
+Efficiency Rating: Excellent
